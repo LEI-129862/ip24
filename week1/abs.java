@@ -1,3 +1,3 @@
-double abs(double a , double b){
-    return a>b ? 1 : -1;
+double abs(double a){
+    return a>0 ? 1 : -1;
 }
